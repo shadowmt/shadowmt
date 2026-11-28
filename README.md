@@ -6,7 +6,7 @@ Software Engineer specializing in end-to-end development in small teams, legacy 
 - 💼 **Core Experience**: PHP (11 yrs) / Python (8 yrs) / TypeScript (8 yrs)
 - 🔄 **Specialty**: Legacy-to-Modern Framework Migration, Backend API Design, Full-stack Web Development
 - 🤖 **AI-Driven Dev**: Local LLM Environment Setup, Coding Agent Integration (Privacy-first & Offline-capable workflows)
-- 🚀 **Currently Exploring**: C# / .NET 10, Kubernetes / GitOps (ArgoCD)
+- 🛠️ **Verified Tech Stack**: C# / .NET 10, Kubernetes (minikube) / GitOps (ArgoCD)
 
 ---
 
@@ -16,4 +16,5 @@ Software Engineer specializing in end-to-end development in small teams, legacy 
 
 - **[laravel-ci3-strangler-proxy](https://github.com)**: CodeIgniter 3 から Laravel 12 への段階的移行（Strangler Fig パターン）を再現した PoC。前面の Laravel 薄いラッパと署名付き HTTP ヘッダによる認証並行稼働のアーキテクチャ検証リポジトリです。
 - **[WorkLog](https://github.com)**: `.NET 10 / ASP.NET Core Web API / EF Core / WinUI 3` を用いた作業ログ管理アプリケーション。クリーンな層分離とテスト・CI基盤の設計を検証しています。
-- **[dotnet-lab](https://github.com/shadowmt/dotnet-lab)**: .NET 10、Kubernetes（minikube）、ArgoCD を用いたクラウドネイティブ開発および GitOps の実践・検証リポジトリ。
+- **[dotnet-lab](https://github.com)**: .NET 10、Kubernetes（minikube）、ArgoCD を用いたクラウドネイティブ開発および GitOps の構築・検証リポジトリ。
+
