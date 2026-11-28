@@ -14,7 +14,7 @@ Software Engineer specializing in end-to-end development in small teams, legacy 
 
 業務ではPHP / Python / TypeScriptを用いたWebシステム開発・リプレイスを長年担当してきました。現在、セキュリティ制約のある現場でもAI活用を推進できるよう**ローカルLLMとコーディングエージェントを連携させた開発環境**を構築・運用しながら、最新スタックの検証に取り組んでいます。
 
-- **[laravel-ci3-strangler-proxy](https://github.com)**: CodeIgniter 3 から Laravel 12 への段階的移行（Strangler Fig パターン）を再現した PoC。前面の Laravel 薄いラッパと署名付き HTTP ヘッダによる認証並行稼働のアーキテクチャ検証リポジトリです。
-- **[WorkLog](https://github.com)**: `.NET 10 / ASP.NET Core Web API / EF Core / WinUI 3` を用いた作業ログ管理アプリケーション。クリーンな層分離とテスト・CI基盤の設計を検証しています。
-- **[dotnet-lab](https://github.com)**: .NET 10、Kubernetes（minikube）、ArgoCD を用いたクラウドネイティブ開発および GitOps の構築・検証リポジトリ。
+- **[laravel-ci3-strangler-proxy](https://github.com/shadowmt/laravel-ci3-strangler-proxy)**: CodeIgniter 3 から Laravel 12 への段階的移行（Strangler Fig パターン）を再現した PoC。前面の Laravel 薄いラッパと署名付き HTTP ヘッダによる認証並行稼働のアーキテクチャ検証リポジトリです。
+- **[WorkLog](https://github.com/shadowmt/WorkLog)**: `.NET 10 / ASP.NET Core Web API / EF Core / WinUI 3` を用いた作業ログ管理アプリケーション。クリーンな層分離とテスト・CI基盤の設計を検証しています。
+- **[dotnet-lab]([https://github.com](https://github.com/shadowmt/dotnet-lab)**: .NET 10、Kubernetes（minikube）、ArgoCD を用いたクラウドネイティブ開発および GitOps の構築・検証リポジトリ。
 
