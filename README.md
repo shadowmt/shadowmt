@@ -1,16 +1,19 @@
-## Hi there 👋
+### 👋 About Me
 
-<!--
-**shadowmt/shadowmt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+少人数体制での設計〜実装・運用までの一気通貫開発、およびレガシーシステムのモダン化を得意とするソフトウェアエンジニアです。現在はローカルLLMを活用したセキュアなAI駆動開発フローの実践と、最新アーキテクチャの検証にも注力しています。
+Software Engineer specializing in end-to-end development in small teams, legacy system modernization, and privacy-first AI-driven development using local LLMs.
 
-Here are some ideas to get you started:
+- 💼 **Core Experience**: PHP (11 yrs) / Python (8 yrs) / TypeScript (8 yrs)
+- 🔄 **Specialty**: Legacy-to-Modern Framework Migration, Backend API Design, Full-stack Web Development
+- 🤖 **AI-Driven Dev**: Local LLM Environment Setup, Coding Agent Integration (Privacy-first & Offline-capable workflows)
+- 🚀 **Currently Exploring**: C# / .NET 10, Kubernetes / GitOps (ArgoCD)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Technical Focus & Personal Projects
+
+業務ではPHP / Python / TypeScriptを用いたWebシステム開発・リプレイスを長年担当してきました。現在、セキュリティ制約のある現場でもAI活用を推進できるよう**ローカルLLMとコーディングエージェントを連携させた開発環境**を構築・運用しながら、最新スタックの検証に取り組んでいます。
+
+- **[laravel-ci3-strangler-proxy](https://github.com)**: CodeIgniter 3 から Laravel 12 への段階的移行（Strangler Fig パターン）を再現した PoC。前面の Laravel 薄いラッパと署名付き HTTP ヘッダによる認証並行稼働のアーキテクチャ検証リポジトリです。
+- **[WorkLog](https://github.com)**: `.NET 10 / ASP.NET Core Web API / EF Core / WinUI 3` を用いた作業ログ管理アプリケーション。クリーンな層分離とテスト・CI基盤の設計を検証しています。
+- **[dotnet-lab](https://github.com/shadowmt/dotnet-lab)**: .NET 10、Kubernetes（minikube）、ArgoCD を用いたクラウドネイティブ開発および GitOps の実践・検証リポジトリ。
